@@ -1,0 +1,16 @@
+managed implementation in class zbp_i_ter_processorderdetails unique;
+
+
+define behavior for ZI_TER_PROCESSORDERDETAILS //alias <alias_name>
+with unmanaged save
+//persistent table <???>
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  //  create;
+  update;
+  //  delete;
+  action UpdateCostingVariant parameter Za_ter_Actual_cost_var result [1] $self;
+
+}

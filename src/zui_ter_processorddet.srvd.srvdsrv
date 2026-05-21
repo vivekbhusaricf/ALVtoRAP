@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition Process order details'
+define service ZUI_TER_PROCESSORDDET {
+  expose ZC_TER_PROCESSORDERDETAILS;
+}
